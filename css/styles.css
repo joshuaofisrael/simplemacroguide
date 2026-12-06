@@ -850,3 +850,18 @@ article p,.post p,.prose p,main p{line-height:1.7;max-width:68ch}
 footer,.site-footer{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .card img,article img,.post img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 @media (max-width:640px){main,.content{padding-left:12px;padding-right:12px}}
+
+.figures-checked {
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 0 0 1.25rem;
+}
+.figures-checked p { margin: 0 0 0.65rem; }
+.figures-checked p:last-child { margin-bottom: 0; }
+.figures-checked.is-stale {
+  background: #faf6f0;
+  border-color: #e0d0b8;
+}
+.figures-stale-note { font-weight: 600; }

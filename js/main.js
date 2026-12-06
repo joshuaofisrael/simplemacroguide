@@ -4513,3 +4513,27 @@
     ppcRender();
   }
 })();
+
+/* Visible expiry for pages that quote official economic prints. */
+(function () {
+  "use strict";
+  var boxes = document.querySelectorAll(".figures-checked[data-checked]");
+  if (!boxes.length) return;
+  var now = new Date();
+  var todayUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  Array.prototype.forEach.call(boxes, function (el) {
+    var parts = (el.getAttribute("data-checked") || "").split("-");
+    if (parts.length !== 3) return;
+    var checked = Date.UTC(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+    var limit = parseInt(el.getAttribute("data-stale-after") || "45", 10);
+    if (!isFinite(checked) || !isFinite(limit)) return;
+    var age = Math.floor((todayUtc - checked) / 86400000);
+    if (age > limit) {
+      el.classList.add("is-stale");
+      var note = document.createElement("p");
+      note.className = "figures-stale-note";
+      note.textContent = "This check is " + age + " days old. That is past the window set for this page. Treat the numbers as a dated snapshot and open the official source for a later print.";
+      el.appendChild(note);
+    }
+  });
+})();
