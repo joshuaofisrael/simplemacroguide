@@ -1,26 +1,15 @@
-/* Simple Macro Guide cookie banner (Google Consent Mode v2).
-   Defaults (set inline in each page head): analytics_storage, ad_storage, ad_user_data, ad_personalization denied.
-   The Google Analytics 4 tag is downloaded only after Accept. Reject or no choice never loads gtag.js.
-   The choice is kept in localStorage. Any element with data-consent-open reopens the banner. */
+/* Simple Macro Guide cookie banner (Google Consent Mode v2, advanced).
+   gtag.js loads from each page head on every visit. Consent defaults in that head
+   deny ads storage everywhere. Analytics storage is denied in the EEA, UK and
+   Switzerland until Accept, and granted elsewhere unless a stored Reject is applied
+   before config. The choice is kept in localStorage under mtm-analytics-consent.
+   Accept and Reject update analytics_storage only. Ads storage stays denied.
+   Any element with data-consent-open reopens the banner. */
 (function () {
   var KEY = "mtm-analytics-consent";
   function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function g() { if (typeof window.gtag === "function") window.gtag.apply(null, arguments); }
-  function grant() {
-    g("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted" });
-  }
-  function loadGa() {
-    if (window.__mtmGaLoaded || !window.__mtmGaId) return;
-    window.__mtmGaLoaded = true;
-    grant();
-    g("js", new Date());
-    g("config", window.__mtmGaId, { allow_google_signals: false });
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(window.__mtmGaId);
-    document.head.appendChild(s);
-  }
   function clearGa() {
     var host = location.hostname.replace(/^www\./, "");
     document.cookie.split(";").forEach(function (c) {
@@ -47,9 +36,9 @@
   function close() { var el = document.getElementById("mtm-consent"); if (el) el.parentNode.removeChild(el); }
   function choose(v) {
     save(v);
-    if (v === "granted") loadGa();
+    if (v === "granted") g("consent", "update", { analytics_storage: "granted" });
     else {
-      g("consent", "update", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      g("consent", "update", { analytics_storage: "denied" });
       clearGa();
     }
     close();
@@ -63,7 +52,7 @@
     box.setAttribute("aria-label", "Cookie choices");
     box.innerHTML =
       '<div class="in"><p>With your permission we use Google Analytics cookies to count visits, and Google may use advertising cookies. ' +
-      'Nothing from Google Analytics loads unless you choose Accept. ' +
+      'Google Analytics loads on every visit. In the EEA, the UK and Switzerland, analytics cookies are set only after Accept. Elsewhere, analytics is on unless you choose Reject. ' +
       '<a href="/privacy/#google-analytics">Privacy Policy</a></p>' +
       '<div class="b"><button type="button" class="acc">Accept</button>' +
       '<button type="button" class="rej">Reject</button></div></div>';
@@ -78,8 +67,7 @@
   });
   function init() {
     var v = read();
-    if (v === "granted") loadGa();
-    else if (v !== "denied") show(false);
+    if (v !== "granted" && v !== "denied") show(false);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
