@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparative advantage, with the arithmetic | Simple Macro Guide</title>
+<meta name="description" content="A full comparative advantage example: absolute advantage in both goods, opportunity costs, a terms of trade that works, and the cases where the textbook split fails.">
+<link rel="canonical" href="https://simplemacroguide.com/explainers/comparative-advantage.html">
+<meta name="theme-color" content="#2a6f6f">
+<meta property="og:title" content="Comparative advantage, with the arithmetic | Simple Macro Guide">
+<meta property="og:description" content="A full comparative advantage example: absolute advantage in both goods, opportunity costs, a terms of trade that works, and the cases where the textbook split fails.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://simplemacroguide.com/explainers/comparative-advantage.html">
+<meta property="og:site_name" content="Simple Macro Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comparative advantage, with the arithmetic | Simple Macro Guide">
+<meta name="twitter:description" content="A full comparative advantage example: absolute advantage in both goods, opportunity costs, a terms of trade that works, and the cases where the textbook split fails.">
+<meta property="og:image" content="https://simplemacroguide.com/images/explainers-net-exports-port.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A container ship loaded with shipping containers beside gantry cranes at sunset">
+<meta name="twitter:image" content="https://simplemacroguide.com/images/explainers-net-exports-port.webp">
+<meta name="twitter:image:alt" content="A container ship loaded with shipping containers beside gantry cranes at sunset">
+<link rel="stylesheet" href="../css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Comparative advantage, with the arithmetic",
+  "description": "A full numerical example of comparative advantage, absolute advantage, and the terms of trade.",
+  "url": "https://simplemacroguide.com/explainers/comparative-advantage.html",
+  "author": {"@type": "Organization", "name": "Simple Macro Guide", "url": "https://simplemacroguide.com/"},
+  "publisher": {"@type": "Organization", "name": "Simple Macro Guide", "url": "https://simplemacroguide.com/"},
+  "image": "https://simplemacroguide.com/images/explainers-net-exports-port.webp",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a country have absolute advantage in both goods and still gain from trade?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Absolute advantage is about who uses fewer hours. Comparative advantage is about who gives up less of the other good. In the worked example on this page, one country is faster at both goods and still gains by specialising in the good with the lower opportunity cost."}
+    },
+    {
+      "@type": "Question",
+      "name": "What price makes both sides gain?",
+      "acceptedAnswer": {"@type": "Answer", "text": "A price strictly between the two opportunity costs. In the example, one cloth costs 2 wheat at home and 1 wheat abroad. Trade at exactly 1 or exactly 2 leaves one side no better off. A price such as 1.5 wheat per cloth leaves a gain for both."}
+    },
+    {
+      "@type": "Question",
+      "name": "Does comparative advantage explain a trade deficit?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No. Comparative advantage says which goods a country produces at lower opportunity cost. A trade deficit is about spending, saving, and capital flows. A country can follow comparative advantage and still import more than it exports in a given year."}
+    }
+  ]
+}
+</script>
+<script>window.__mtmGaId="G-LEF2FRZZ2N";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});</script>
+<script src="../js/consent.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="../">Simple <span>Macro</span> Guide</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Primary">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../topics/">Topics</a></li>
+<li><a href="../explainers/" aria-current="page">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../data/">Data</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<article class="narrow">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<ol>
+<li><a href="../">Home</a></li>
+<li><a href="./">Explainers</a></li>
+<li aria-current="page">Comparative advantage</li>
+</ol>
+</nav>
+<header class="hero" style="border:none;margin:0;padding-bottom:0">
+<h1>Comparative advantage, with the arithmetic</h1>
+<p class="article-meta">Explainer · Trade · Classroom numbers, not a dataset · Updated 9 Dec 2026</p>
+</header>
+<figure class="article-photo">
+<img src="../images/explainers-net-exports-port.webp" alt="A container ship loaded with shipping containers beside gantry cranes at sunset" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+<figcaption>Illustrative AI generated photo. The ship is not evidence about who exports what. <a class="src" href="../image-policy/">Source</a></figcaption>
+</figure>
+<div class="article-body">
+
+<p>Comparative advantage is a claim about opportunity cost, not about who is "better" in the everyday sense. The country that gives up less of good B to make one more unit of good A should be the one that makes A, even if the other country is faster at both. David Ricardo set that logic out in 1817 in <em>On the Principles of Political Economy and Taxation</em>, with England, Portugal, cloth, and wine. The numbers below are not his. They are a classroom sketch with round hours, so you can see the gain in units rather than in a slogan. Nothing in the table is a US or UK production statistic.</p>
+
+<h2>Absolute advantage is the easy comparison, and it is the wrong one</h2>
+<p>Give each country 120 hours of labour, one input, two goods, and constant hours per unit. Wheat and cloth. That constant hours assumption is a straight line <a href="production-possibilities-curve.html">production possibilities curve</a>. A bowed curve comes later, and it changes how far specialisation goes.</p>
+<div class="table-scroll">
+<table class="stat-table">
+<thead><tr><th></th><th>Hours for one unit of wheat</th><th>Hours for one unit of cloth</th><th>Most wheat, if that is all they make</th><th>Most cloth, if that is all they make</th></tr></thead>
+<tbody>
+<tr><td>Home</td><td>2</td><td>4</td><td>60</td><td>30</td></tr>
+<tr><td>Foreign</td><td>6</td><td>6</td><td>20</td><td>20</td></tr>
+</tbody>
+</table>
+</div>
+<p>Home uses fewer hours for wheat and fewer hours for cloth. Home has an absolute advantage in both goods. If you stopped there, you would tell Foreign not to bother. That is the mistake. Trade does not ask who is faster. It asks what each side gives up.</p>
+
+<h2>Opportunity cost decides who makes what</h2>
+<p>Opportunity cost of a unit of wheat is the cloth you do not make with those hours.</p>
+<p>Home spends 2 hours on wheat. Those 2 hours would have made half a unit of cloth, because cloth takes 4 hours. Cost of one wheat at Home: 0.5 cloth.</p>
+<p>Foreign spends 6 hours on wheat. Those 6 hours would have made one cloth, because cloth also takes 6 hours. Cost of one wheat in Foreign: 1 cloth.</p>
+<p>Home gives up less cloth per wheat. Home has the comparative advantage in wheat.</p>
+<p>Turn it around for cloth. Home's 4 hours of cloth would have made 2 wheat. Cost of one cloth at Home: 2 wheat. Foreign's 6 hours of cloth would have made 1 wheat. Cost of one cloth in Foreign: 1 wheat. Foreign gives up less wheat per cloth. Foreign has the comparative advantage in cloth, even though Foreign is slower at cloth in clock time.</p>
+<p>You can check the same ratios in the <a href="../calculators/opportunity-cost.html">opportunity cost calculator</a>. Type output per hour if you prefer that direction. Home makes 0.5 wheat per hour and 0.25 cloth per hour. Foreign makes about 0.167 of either per hour. The calculator should hand you the same ordering. If it does not, you have entered output and hours the wrong way round. That mixup is the most common way to "prove" the faster country should make everything.</p>
+
+<h2>A price that leaves something for both sides</h2>
+<p>Home will not pay more than 2 wheat for a unit of cloth. It can make cloth itself at that cost. Foreign will not sell cloth for less than 1 wheat. That is what cloth costs Foreign to produce. Any price strictly between 1 and 2 wheat per cloth beats self sufficiency for both. At exactly 1, Foreign is indifferent. At exactly 2, Home is indifferent. The gains sit in the interior.</p>
+<p>Use 1.5 wheat per cloth. That is 3 wheat for 2 cloth, or 15 wheat for 10 cloth. Specialise along the comparative advantage line. Home spends all 120 hours on wheat and makes 60. Foreign spends all 120 hours on cloth and makes 20. Then Home ships 15 wheat and receives 10 cloth.</p>
+<div class="table-scroll">
+<table class="stat-table">
+<thead><tr><th></th><th>After trade</th><th>Same cloth or wheat, made alone</th><th>What trade adds</th></tr></thead>
+<tbody>
+<tr><td>Home</td><td>45 wheat and 10 cloth</td><td>10 cloth would have used 40 hours, leaving 80 hours and 40 wheat</td><td>5 extra wheat</td></tr>
+<tr><td>Foreign</td><td>15 wheat and 10 cloth</td><td>15 wheat would have used 90 hours, leaving 30 hours and 5 cloth</td><td>5 extra cloth</td></tr>
+</tbody>
+</table>
+</div>
+<p>Home's check: 10 cloth made at home costs 20 wheat (the opportunity cost is 2 wheat per cloth), so 10 cloth and 40 wheat is the no trade bundle with that much cloth. Trade delivers 10 cloth and 45 wheat. Foreign's check: 15 wheat made at home costs 15 cloth, so the no trade bundle with that much wheat is 15 wheat and 5 cloth. Trade delivers 15 wheat and 10 cloth. Both have more. Nobody got faster. The hours did not change. The gain is from stopping the high cost production.</p>
+<p>If you are sketching this for AP Macro, draw two straight production possibilities curves, mark the slope as the opportunity cost, and do not shift the curves when trade opens. Trade changes the consumption point. It does not, in this model, invent new hours. A point outside a country's own curve is reachable only by consuming some of the other country's output. That is the entire trick, and it is easy to draw as if the curve itself jumped.</p>
+
+<h2>Where the arithmetic stops being a map of a real port</h2>
+<p>Transport can eat the gap. Suppose moving a unit of cloth costs the equivalent of 0.6 wheat. A price of 1.5 wheat looks fine on paper and fails once freight is paid, because the seller nets 0.9, which is below Foreign's cost of 1. The no trade band is wider than the two opportunity costs once you add a wedge. Tariffs do the same job as freight. They do not repeal opportunity cost. They move the price the producer receives away from the price the buyer pays, and they can push that wedge outside the 1 to 2 window so that trade in cloth stops even though the hours have not changed.</p>
+<p>Constant hours are the strong assumption. If opportunity cost rises as you make more of a good, the curve bows out, which is the usual textbook picture and the one on the production possibilities page. You then do not specialise all the way to 60 wheat and zero cloth. You move along the curve until your opportunity cost matches the world price, and you still produce some of the other good. Full specialisation is a straight line result. Quoting it as "each country makes only one good" is how the model gets a bad reputation it earned only in the simplest drawing.</p>
+<p>One input and two goods is the other simplification. Real production uses capital, land, and intermediate parts that cross the border more than once. A car exported from one country can contain steel, chips, and design hours from several others. Comparative advantage still applies to the stage you are actually good at, but the customs form that says "car" will not tell you whose hours were the scarce ones. The <a href="../topics/international-trade.html">trade topic</a> is the place for balances and exchange rates. This page is only the cost comparison.</p>
+<p>Wages are not in the table, on purpose. Ricardo's step from hours to money prices needs a wage and a story about how high that wage can go before the cost ordering flips. If Home's wage is high enough, Home can lose the cost advantage in wheat even while it keeps the hourly advantage. Teaching the hours and then announcing "so Home will export wheat" skips that step. For a first pass, stay in units of wheat and cloth. Bring money in only when you can state the wage.</p>
+
+<h2>What this does not say about deficits, jobs, or "winning"</h2>
+<p>A trade deficit is not a failed comparative advantage. Comparative advantage picks the mix of goods. The deficit is about whether a country is spending more than its income and borrowing the difference. That identity, and the statistical gap that shows up when you try to match the accounts, is on the <a href="net-exports-capital-flows.html">net exports and capital flows</a> page. You can follow the hours logic in this example and still import more than you export in a given year, if investment at home is larger than saving.</p>
+<p>The example also says nothing about who inside the country gains. Home's cloth workers, in a fuller model, are the people whose good is now imported. The country's consumption bundle is larger. A particular town can still lose the mill. Calling the result "both countries gain" is a statement about the goods available, not a statement that every job is safe. If you need the labour market side, use the <a href="../topics/unemployment.html">unemployment topic</a> and the <a href="types-of-unemployment.html">types of unemployment</a> page. Structural unemployment is the name for a skill or a location that the new mix of goods does not want. The trade model does not make that zero.</p>
+<p>Nor does the model rank living standards. Home produces more per hour. That absolute advantage is real in the table, and it is why Home's no trade bundle is already richer. Trade raises both bundles relative to their own no trade options. It does not make Foreign as rich as Home. People slide from "gains from trade" to "trade equalises incomes." The arithmetic here does not say that.</p>
+
+<h2>How to do the next example without a new theory</h2>
+<p>Write down hours per unit, or output per hour, but do not mix the two in one column. Compute the opportunity cost of each good in each country by dividing. The lower cost exports that good. Mark the two costs of the imported good as a range. Pick a price strictly inside the range, specialise, and trade a round quantity that both sides can actually produce. Then rebuild the no trade bundle that matches one of the goods and see what is left of the other. If the leftover is smaller than the trade bundle, you have a gain. If it is not, the price is outside the range or you have specialise on the wrong good.</p>
+<p>The <a href="../glossary/#comparative-advantage">glossary entry</a> is the one sentence version. The <a href="../glossary/#opportunity-cost">opportunity cost entry</a> is the slope. For the exam sketch, Unit 1 of the <a href="../ap-macroeconomics/">AP Macroeconomics hub</a> is where this drawing sits. Exchange rates, which translate these goods prices into money across borders, start on the <a href="exchange-rates-ppp.html">purchasing power parity page</a>. None of the hours above are a recommendation to buy or sell a currency, a share, or a commodity.</p>
+
+<h2 id="faq">Short answers</h2>
+<h3>Can a country be faster at both goods and still gain from trade?</h3>
+<p>Yes. In the table, Home needs fewer hours for wheat and for cloth. Foreign still has the lower opportunity cost in cloth, 1 wheat instead of 2. Home specialises in wheat, Foreign in cloth, and both consumption bundles beat what each could make alone.</p>
+<h3>What price makes both sides better off?</h3>
+<p>Strictly between the two opportunity costs. Here, between 1 and 2 wheat per cloth. At 1.5, Home ends with 5 more wheat than the no trade bundle that includes the same 10 cloth, and Foreign ends with 5 more cloth than the no trade bundle that includes the same 15 wheat.</p>
+<h3>Does this explain a trade deficit?</h3>
+<p>No. It explains the mix of goods, not the gap between exports and imports. That gap is saving, investment, and capital flows. A country can specialise along comparative advantage and still run a deficit.</p>
+
+<p>Related pages: <a href="../calculators/opportunity-cost.html">opportunity cost calculator</a>, <a href="production-possibilities-curve.html">production possibilities curve</a>, <a href="../topics/international-trade.html">international trade</a>, <a href="balance-of-payments.html">balance of payments</a>.</p>
+</div>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<a class="logo" href="../" style="color:#fff;text-decoration:none">Simple <span style="color:#a8d4d4">Macro</span> Guide</a>
+<p style="margin:0.6rem 0 0;max-width:28rem">Clear, calm explanations of how economies work, with a UK and US focus. Educational only; not investment advice.</p>
+</div>
+<div>
+<h2>Explore</h2>
+<ul>
+<li><a href="../topics/">Topics</a></li>
+<li><a href="../explainers/">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../data/">Data guides</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+</ul>
+</div>
+<div>
+<h2>About</h2>
+<ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../sources/">Sources</a></li>
+<li><a href="mailto:joshuaofisrael@gmail.com?subject=%5BContact%3A%20simplemacroguide%5D">Email</a></li>
+</ul>
+</div>
+<div class="footer-note">
+<p>Content is for education. Not financial, investment, tax, or legal advice. Verify figures with primary sources such as the World Bank, ONS, and FRED.</p>
+<p>AP and Advanced Placement are registered trademarks of the College Board, which is not affiliated with and does not endorse this site.</p>
+<ul class="footer-legal-links" aria-label="Legal">
+<li><a href="../terms/">Terms of Use</a></li>
+<li><a href="../privacy/">Privacy Policy</a></li>
+<li><a href="../editorial/">Editorial policy</a></li>
+<li><a href="../image-policy/">Image policy</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><button type="button" class="consent-link" data-consent-open>Cookie choices</button></li>
+</ul>
+</div>
+</div>
+</footer>
+<script src="../js/main.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dec4f4e1d796410298bde95049563074"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
