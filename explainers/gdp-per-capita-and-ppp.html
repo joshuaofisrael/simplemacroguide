@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GDP per capita and purchasing power parity | Simple Macro Guide</title>
+<meta name="description" content="GDP per person, market exchange rates, and purchasing power parity: what each comparison answers, a worked example with invented prices, and where the official series live.">
+<link rel="canonical" href="https://simplemacroguide.com/explainers/gdp-per-capita-and-ppp.html">
+<meta name="theme-color" content="#2a6f6f">
+<meta property="og:title" content="GDP per capita and purchasing power parity | Simple Macro Guide">
+<meta property="og:description" content="GDP per person, market exchange rates, and purchasing power parity: what each comparison answers, a worked example with invented prices, and where the official series live.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://simplemacroguide.com/explainers/gdp-per-capita-and-ppp.html">
+<meta property="og:site_name" content="Simple Macro Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GDP per capita and purchasing power parity | Simple Macro Guide">
+<meta name="twitter:description" content="GDP per person, market exchange rates, and purchasing power parity: what each comparison answers, a worked example with invented prices, and where the official series live.">
+<meta property="og:image" content="https://simplemacroguide.com/images/countries-container-port.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Shipping containers stacked at a port, with cranes and a cargo ship">
+<meta name="twitter:image" content="https://simplemacroguide.com/images/countries-container-port.webp">
+<meta name="twitter:image:alt" content="Shipping containers stacked at a port, with cranes and a cargo ship">
+<link rel="stylesheet" href="../css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "GDP per capita and purchasing power parity",
+  "description": "GDP per person, market exchange rates, and purchasing power parity: what each comparison answers, a worked example with invented prices, and where the official series live.",
+  "url": "https://simplemacroguide.com/explainers/gdp-per-capita-and-ppp.html",
+  "author": {"@type": "Organization", "@id": "https://simplemacroguide.com/#organization", "name": "Simple Macro Guide", "url": "https://simplemacroguide.com/"},
+  "publisher": {"@type": "Organization", "@id": "https://simplemacroguide.com/#organization", "name": "Simple Macro Guide", "url": "https://simplemacroguide.com/"},
+  "image": "https://simplemacroguide.com/images/countries-container-port.webp",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "mainEntityOfPage": "https://simplemacroguide.com/explainers/gdp-per-capita-and-ppp.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://simplemacroguide.com/explainers/gdp-per-capita-and-ppp.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is GDP per capita?",
+      "acceptedAnswer": {"@type": "Answer", "text": "GDP per capita is gross domestic product divided by population. It is an average of production per person, not a measure of a typical household's income, and it says nothing by itself about how that production is distributed."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why do market exchange rates mislead cost of living comparisons?",
+      "acceptedAnswer": {"@type": "Answer", "text": "A market exchange rate is the price of one currency in terms of another in the foreign exchange market. It is pulled around by trade, capital flows, and interest rates. It is not the ratio of the prices of a common basket of goods, so converting GDP at that rate does not equalise purchasing power."}
+    },
+    {
+      "@type": "Question",
+      "name": "What is purchasing power parity?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Purchasing power parity is an exchange rate that equalises the price of a common basket of goods and services across countries. Dividing GDP by population and converting at PPP rates is the usual way international agencies compare the volume of goods a country's production could buy at home."}
+    }
+  ]
+}
+</script>
+<script>window.__mtmGaId="G-LEF2FRZZ2N";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});</script>
+<script src="../js/consent.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="../">Simple <span>Macro</span> Guide</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Primary"><ul>
+<li><a href="../">Home</a></li>
+<li><a href="../topics/">Topics</a></li>
+<li><a href="../explainers/" aria-current="page">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../data/">Data</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<article>
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<ol>
+<li><a href="../">Home</a></li>
+<li><a href="./">Explainers</a></li>
+<li aria-current="page">GDP per capita and PPP</li>
+</ol>
+</nav>
+<header class="hero" style="border:none;margin:0;padding-bottom:0">
+<h1>GDP per capita and purchasing power parity</h1>
+<p class="lede">GDP per person tells you how much was produced per head. It does not, by itself, tell you how far that production goes inside the country. Purchasing power parity is the comparison that tries to answer the second question.</p>
+<p class="article-meta">Updated 9 December 2026 · Educational only, not investment advice</p>
+</header>
+<figure class="article-photo">
+<img src="../images/countries-container-port.webp" alt="Shipping containers stacked at a port, with cranes and a cargo ship" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+<figcaption>Illustrative AI generated photo <a class="src" href="../image-policy/">Source</a></figcaption>
+</figure>
+<div class="article-body">
+<p>Rankings of "the richest countries" are usually a GDP figure that has been divided by population and then converted into dollars. Two quiet choices decide whether that ranking means anything. The first is which GDP you divided: nominal or real, total or per person. The second is which exchange rate you used: the market rate, or a purchasing power parity rate. Swap either choice and the order of countries can change.</p>
+<p>This page explains those choices, works a numerical example with invented prices, and points to the agencies that publish the real series. It does not rank countries, and it does not use a live dollar figure that would be stale by the next release. For the building block, see <a href="../topics/gdp.html">GDP and growth</a> and <a href="nominal-vs-real-gdp.html">nominal versus real GDP</a>. For the foreign exchange side, see <a href="exchange-rates-ppp.html">exchange rates and purchasing power parity</a>.</p>
+
+<h2>What GDP per capita is</h2>
+<p>Gross domestic product is the value of final goods and services produced in a country during a period. The <a href="https://www.bea.gov/resources/learning-center/what-to-know-gdp" rel="noopener noreferrer">Bureau of Economic Analysis</a> uses that definition for the United States. Divide by population and you have GDP per capita, an average of production per person.</p>
+<p>An average is not a typical person. GDP includes business investment and a large part of government output, not only what households buy. It says nothing about the distribution. A country can have a high GDP per capita and a large share of people with low consumption. It also misses production that is not sold, including a great deal of unpaid care. Those limits are not a reason to ignore the measure. They are a reason not to treat a league table as a welfare ranking.</p>
+<p>International series are explicit about the population they divide by. The World Bank's GDP per capita series, documented on <a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.CD" rel="noopener noreferrer">World Bank Open Data</a>, divides GDP by midyear population. If you build the ratio yourself from a domestic release, use the population concept that release specifies, and do not mix a midyear population with an end year one without saying so.</p>
+<p>Inside one country over time, the useful companion is real GDP per capita. Real GDP holds prices constant, so the per person figure can rise because more was produced per person, not because the price tags changed. BEA publishes real GDP and a population figure you can use with it. The identity that links nominal GDP, real GDP, and the price level is the GDP deflator, which the <a href="../calculators/gdp-deflator.html">deflator calculator</a> will rearrange if you want to see the arithmetic.</p>
+
+<h2>Three comparisons that get collapsed into one headline</h2>
+<div class="table-scroll">
+<table class="stat-table">
+<thead><tr><th>Comparison</th><th>What it answers</th><th>What it does not answer</th></tr></thead>
+<tbody>
+<tr><td>Nominal GDP</td><td>The dollar, pound, or local currency value of production at current prices</td><td>Whether more goods were made, or whether people are better off</td></tr>
+<tr><td>Real GDP per capita</td><td>Whether the volume of production per person rose, inside one country, using that country's prices</td><td>How that volume compares with another country's cost of living</td></tr>
+<tr><td>GDP per capita at market exchange rates</td><td>How large that production looks when currencies are converted at the rate traders use</td><td>How many local baskets the production would buy</td></tr>
+<tr><td>GDP per capita at purchasing power parity</td><td>How that production compares when a common basket is priced in each country</td><td>Who can actually buy that basket, or how equal the country is</td></tr>
+</tbody>
+</table>
+</div>
+<p>Market exchange rates matter for trade, debt denominated in foreign currency, and the dollar value of cross border payments. They are the right converter for those questions. They are a poor converter for "what does a haircut, a bus fare, and a bag of rice cost at home." Non traded services are a large part of consumption, and their prices differ across countries by more than traded goods do. A market rate does not have to equalise those local prices. Capital flows and interest rates move it for reasons that have little to do with the price of bread.</p>
+
+<h2>What purchasing power parity does</h2>
+<p>Purchasing power parity starts from a basket. If the same basket costs 100 units of currency A at home and 250 units of currency B at home, the PPP exchange rate between them is 2.5 units of B per unit of A. At that rate, the basket costs the same amount of A whether you buy it in A or convert and buy it in B. That is the definition. It is not a forecast that the market rate will move to 2.5.</p>
+<p>The official baskets are not a single restaurant sandwich. The International Comparison Program, coordinated by the World Bank, collects prices across countries and produces PPP rates and price level indexes. The program's own description is on the <a href="https://www.worldbank.org/en/programs/icp" rel="noopener noreferrer">World Bank ICP page</a>. OECD publishes related purchasing power parities for its members. Those projects revise methods and benchmark years. A PPP converted GDP for one benchmark year is not automatically comparable with a figure from an older benchmark unless the publisher has linked them. Read the series notes.</p>
+<p>A classroom shortcut is the <a href="../calculators/purchasing-power-parity.html">purchasing power parity calculator</a> on this site. You type two basket prices and, if you want, a market rate. It returns the PPP rate implied by your prices, and the gap versus the market rate. It does not look up the ICP basket. Your prices are your assumption.</p>
+<p>The <a href="exchange-rates-ppp.html">exchange rate explainer</a> covers the real exchange rate, which is the market rate adjusted by the two countries' price levels. PPP is the special case where that real rate is one, for the basket you chose. Economies can sit away from that case for years. Citing PPP is not a claim that the market rate is "wrong".</p>
+
+<h2>A worked example with invented prices</h2>
+<p>Every number in this section is made up. Neither country is the United States or the United Kingdom. The point is the arithmetic.</p>
+<p>Country A produces a GDP of 1,000 billion units of currency A. Population is 50 million. GDP per capita is 1,000 billion divided by 50 million, which is 20,000 currency A per person.</p>
+<p>Country B produces a GDP of 2,000 billion units of currency B. Population is also 50 million. GDP per capita is 40,000 currency B per person.</p>
+<p>A standard basket of goods and services costs 100 in A and 250 in B. The PPP rate is therefore 250 divided by 100, which is 2.5 units of B per unit of A.</p>
+<p>Suppose the market exchange rate is 2 units of B per unit of A. Convert B's GDP per capita at the market rate: 40,000 divided by 2 is 20,000 currency A. The two countries look equally "rich" in A's currency. That comparison answers a financial question: what the average product looks like if you convert it at the rate in the foreign exchange market.</p>
+<p>Now convert at PPP. B's 40,000 divided by 2.5 is 16,000 currency A. Country A, at 20,000, can buy more baskets per person. You can see the same fact without exchange rates. In A, 20,000 currency A buys 20,000 divided by 100, which is 200 baskets. In B, 40,000 currency B buys 40,000 divided by 250, which is 160 baskets. The market rate comparison hid a gap in local purchasing power because the market rate (2) was not the basket rate (2.5).</p>
+<p>Change one assumption and the moral moves. If the market rate had been 2.5, the two comparisons would agree. If B's basket had cost 200 instead of 250, PPP would have been 2, the market rate and the basket rate would match, and B's basket count would have been 40,000 divided by 200, which is 200 baskets, the same as A. The method is only as good as the basket. A basket that ignores housing will flatter a country where housing is the expensive item.</p>
+
+<h2>What the comparison still misses</h2>
+<ul>
+<li><strong>Distribution.</strong> GDP per capita is a mean. Two countries with the same mean can have very different medians. Inequality is a different statistic.</li>
+<li><strong>Hours.</strong> Production per person can be high because each worker produces more per hour, or because people work more hours. GDP per capita does not split those.</li>
+<li><strong>What households actually consume.</strong> Because GDP includes investment and much of government, agencies also publish consumption based comparisons. The ICP material discusses actual individual consumption, which reallocates some government spending on health and education to households. If your question is "what do people consume", look for that concept rather than forcing GDP to answer it.</li>
+<li><strong>Non market life.</strong> Leisure, unpaid care, and environmental damage are largely outside GDP. A higher PPP GDP per capita is not a complete quality of life score. Indexes that try to be complete are different products, with their own judgments, and this page does not adopt one.</li>
+<li><strong>Your basket versus the average basket.</strong> PPP uses a broad average. A household that spends its money on traded electronics will find market rates more relevant than a household that spends it on local rent and local food.</li>
+<li><strong>Revisions and benchmark years.</strong> Domestic GDP is revised. PPP benchmarks are updated on their own timetable. A ranking copied from an old article may use a retired price survey.</li>
+</ul>
+
+<h2>Where to look the numbers up</h2>
+<p>Use the publisher that matches the question.</p>
+<ul>
+<li><strong>One country over time, volume per person.</strong> For the United States, start at <a href="https://www.bea.gov/data/gdp/gross-domestic-product" rel="noopener noreferrer">BEA gross domestic product</a> and use real GDP with the population concept BEA or the Census Bureau specifies. For the United Kingdom, start at the <a href="https://www.ons.gov.uk/economy/grossdomesticproductgdp" rel="noopener noreferrer">ONS GDP release</a>. Do not convert either series at a market rate if you only wanted to know whether that country produced more per person than it did last year.</li>
+<li><strong>Cross country, dollar size at market rates.</strong> World Bank series NY.GDP.PCAP.CD is GDP per capita in current US dollars. The indicator page states that it is converted at official exchange rates. Use it for a dollar size comparison. Do not describe it as living standards.</li>
+<li><strong>Cross country, purchasing power.</strong> World Bank series NY.GDP.PCAP.PP.CD is GDP per capita converted at PPP. The <a href="https://www.worldbank.org/en/programs/icp" rel="noopener noreferrer">ICP program page</a> explains the price survey behind the rates. OECD purchasing power parities are the parallel source for OECD countries. If a table does not say PPP or market, do not guess.</li>
+<li><strong>The exchange rate itself.</strong> A PPP rate is not the rate you get at a bank. The bank rate is the market rate. The <a href="foreign-exchange-market.html">foreign exchange market</a> page is the classroom graph for that price.</li>
+</ul>
+<p>The <a href="bea-vs-ons-gdp.html">BEA versus ONS</a> page is about comparing growth releases, which is a different task from comparing levels of GDP per capita. Growth rates can be similar while levels, in PPP dollars, are far apart. Keep the two tasks in separate sentences.</p>
+
+<h2>How to read a "richest country" list</h2>
+<p>Before you trust an order of countries, answer four questions from the source note, not from the headline.</p>
+<ol>
+<li>Is the numerator GDP, GNI (which includes net income from abroad), or consumption?</li>
+<li>Is it per person?</li>
+<li>Is the converter a market exchange rate or a PPP rate, and for which benchmark year?</li>
+<li>Is the figure nominal, or a volume measure?</li>
+</ol>
+<p>If the note does not answer them, the list is not yet a measurement. It is a picture of a measurement you have not seen. The <a href="../countries/">country snapshots</a> on this site exist to send you to BEA, ONS, FRED, and the World Bank rather than to host a private league table. Any illustrative number on those pages is labelled as an example.</p>
+<p>A related confusion is growth versus level. A country can grow faster than another for a decade and still have a lower GDP per capita. Catching up is about the gap in levels. The growth rate is about the change. <a href="what-is-macroeconomics.html">What is macroeconomics</a> separates those clocks. So does the loaf of bread example on that page: total real GDP can rise while real GDP per person does not, if population rises in proportion.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Is GDP per capita the same as average income?</h3>
+<p>No. It is production per person. Income measures such as gross national income adjust for income earned abroad and paid abroad. Household income surveys are a third object. They can be the right source for a question about pay. GDP per capita is the right source for a question about production.</p>
+<h3>Should I use PPP to compare the United States and the United Kingdom?</h3>
+<p>Use PPP if the question is how much a broad basket costs in each country, or how volumes of production compare after that price gap. Use the market rate if the question is the dollar value of UK production at the rate in the foreign exchange market, or anything about converting a salary you will actually exchange at a bank. Say which one you used.</p>
+<h3>Does PPP mean the exchange rate should move?</h3>
+<p>Not as a prediction. PPP is an accounting comparison for a basket. Market rates can sit away from it. The real exchange rate is the name for that gap. This site does not forecast either rate.</p>
+<h3>Why is a small rich country's total GDP a bad bragging figure?</h3>
+<p>Total GDP scales with population. A country with more people can have a larger total GDP and a smaller GDP per person. Per person is the comparison that removes the headcount. It still leaves the price concept and the distribution unsolved.</p>
+<h3>Can I build a PPP rate from two prices I found online?</h3>
+<p>You can build a teaching rate, and the calculator on this site will do the division. It is not the ICP rate unless your basket and your prices are the ICP basket and the ICP prices. Label homemade rates as homemade.</p>
+
+<h2>Sources</h2>
+<ul class="source-list">
+<li><a href="https://www.bea.gov/resources/learning-center/what-to-know-gdp" rel="noopener noreferrer">Bureau of Economic Analysis, What to know about GDP</a></li>
+<li><a href="https://www.bea.gov/data/gdp/gross-domestic-product" rel="noopener noreferrer">Bureau of Economic Analysis, Gross domestic product</a></li>
+<li><a href="https://www.ons.gov.uk/economy/grossdomesticproductgdp" rel="noopener noreferrer">Office for National Statistics, Gross domestic product</a></li>
+<li><a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.CD" rel="noopener noreferrer">World Bank, GDP per capita (current US dollars), series notes</a></li>
+<li><a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD" rel="noopener noreferrer">World Bank, GDP per capita, PPP (current international dollars)</a></li>
+<li><a href="https://www.worldbank.org/en/programs/icp" rel="noopener noreferrer">World Bank, International Comparison Program</a></li>
+</ul>
+
+<h2>Related reading</h2>
+<ul>
+<li><a href="nominal-vs-real-gdp.html">Nominal versus real GDP</a> and <a href="bea-vs-ons-gdp.html">BEA versus ONS GDP</a></li>
+<li><a href="exchange-rates-ppp.html">Exchange rates and purchasing power parity</a></li>
+<li><a href="../calculators/purchasing-power-parity.html">PPP calculator</a> and the <a href="../calculators/gdp-deflator.html">GDP deflator calculator</a></li>
+<li><a href="../topics/international-trade.html">International trade</a> and <a href="../topics/gdp.html">GDP and growth</a></li>
+<li><a href="what-is-macroeconomics.html">What is macroeconomics</a></li>
+</ul>
+</div>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<a class="logo" href="../" style="color:#fff;text-decoration:none">Simple <span style="color:#a8d4d4">Macro</span> Guide</a>
+<p style="margin:0.6rem 0 0;max-width:28rem">Clear, calm explanations of how economies work, with a UK and US focus. Educational only; not investment advice.</p>
+</div>
+<div>
+<h2>Explore</h2>
+<ul>
+<li><a href="../topics/">Topics</a></li>
+<li><a href="../explainers/">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../data/">Data guides</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+</ul>
+</div>
+<div>
+<h2>About</h2>
+<ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../sources/">Sources</a></li>
+<li><a href="mailto:joshuaofisrael@gmail.com?subject=%5BContact%3A%20simplemacroguide%5D">Email</a></li>
+</ul>
+</div>
+<div class="footer-note">
+<p>Content is for education. Not financial, investment, tax, or legal advice. Verify figures with primary sources such as the World Bank, ONS, and FRED.</p>
+<p>AP and Advanced Placement are registered trademarks of the College Board, which is not affiliated with and does not endorse this site.</p>
+<ul class="footer-legal-links" aria-label="Legal">
+<li><a href="../terms/">Terms of Use</a></li>
+<li><a href="../privacy/">Privacy Policy</a></li>
+<li><a href="../editorial/">Editorial policy</a></li>
+<li><a href="../image-policy/">Image policy</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><button type="button" class="consent-link" data-consent-open>Cookie choices</button></li>
+</ul>
+</div>
+</div>
+</footer>
+<script src="../js/main.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dec4f4e1d796410298bde95049563074"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

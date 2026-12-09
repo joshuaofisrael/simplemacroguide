@@ -132,7 +132,27 @@ instead of a single average rate.
 <p>If you want the interest rate version of the same idea, the <a href="real-interest-rate.html">real interest rate calculator</a> converts a nominal rate and an inflation rate into a real rate.</p>
 <p>If the price concept is the GDP deflator rather than a consumer index, the <a href="gdp-deflator.html">GDP deflator calculator</a> links nominal GDP, real GDP, and that deflator. It can also turn two deflator indexes into the percent change between them.</p>
 
-<p><a href="index.html">All calculators</a> · <a href="real-interest-rate.html">Real interest rate calculator</a> · <a href="gdp-deflator.html">GDP deflator calculator</a> · <a href="../topics/inflation.html">Inflation topic</a> · <a href="../glossary/#purchasing-power">Purchasing power</a> · <a href="../faq/">FAQ</a></p>
+<h2>Work the formula by hand</h2>
+<p>The button computes amount times (1 + rate/100), raised to the number of years between the two dates. The rate is the one you typed. It is not looked up from BLS, BEA, or ONS.</p>
+<p>Here is a hypothetical check you can do before you trust the screen. Start with 100. Assume 2 percent a year for 10 years. That is an assumption, not a history of inflation. One plus 0.02 is 1.02. Ten years of that factor is 1.02 to the power of 10, which is about 1.219. Times 100 is about 121.90. If the calculator does not land near that figure for those inputs, the inputs are not what you think they are, or the page and the script have drifted. Tell us through <a href="../contact/">Contact</a> if that happens.</p>
+<p>A rough classroom check, the rule of 72, divides 72 by the percent rate to sketch how many years a quantity takes to double. At 2 percent the sketch says about 36 years. It is a sketch. The compound formula above is the one the button uses. Neither one is a prediction that prices will rise at 2 percent.</p>
+<p>Going backwards in time uses a negative number of years, which is the same as dividing by the growth factor. Prices in the end year are not "more real" than prices in the start year. You are only reexpressing one nominal amount in another year's prices, under a constant rate. For a year by year official index, divide by the start year's index and multiply by the end year's index. That ratio already contains the actual path of inflation, including years when the rate was nowhere near your average.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Treating the default 2.5 percent as a fact about 2000 to 2024. The defaults are a worked starting point. Change them.</li>
+<li>Using one average rate for a period that includes a burst of inflation and a long quiet stretch. The compound formula smooths that path into a single number you chose.</li>
+<li>Comparing a CPI adjusted dollar amount with a PCE adjusted one as if the baskets matched. See <a href="../explainers/cpi-vs-pce.html">CPI versus PCE</a>.</li>
+<li>Using this tool to compare two countries. Different currencies need an exchange rate choice as well as a price index. That is <a href="../explainers/gdp-per-capita-and-ppp.html">GDP per capita and purchasing power parity</a>, not this page.</li>
+</ul>
+
+<h2>Questions readers ask</h2>
+<h3>Does this tell me what my savings will be worth?</h3>
+<p>Only under the rate you assumed, and only as a price adjustment. It ignores taxes, interest you earn, and the difference between the basket in the index and the things you actually buy.</p>
+<h3>Which rate should I type?</h3>
+<p>If you are studying the arithmetic, any round rate is fine as long as you say it is assumed. If you are trying to match history, compute the rate from an official index, or skip the average and use the index ratio described above. The <a href="../data/">CPI data guide</a> shows how to read a US or UK price series without mixing monthly and annual changes.</p>
+
+<p><a href="index.html">All calculators</a> · <a href="real-interest-rate.html">Real interest rate calculator</a> · <a href="gdp-deflator.html">GDP deflator calculator</a> · <a href="../topics/inflation.html">Inflation topic</a> · <a href="../glossary/#purchasing-power">Purchasing power</a> · <a href="../faq/">FAQ</a> · <a href="../editorial/">Editorial policy</a></p>
 </div>
 </main>
 <footer class="site-footer">
