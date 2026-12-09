@@ -127,6 +127,31 @@ instead of a single average rate.
 <p style="margin:0">Defaults (100 from 2000 to 2024 at 2.5 percent) are illustrative. They are not a claim about actual US or UK inflation over that span.</p>
 </div>
 
+<h2>How to use the tool, step by step</h2>
+<ol>
+<li>Type the amount you want to restate. The tool does not convert currencies. One hundred pounds stays in pounds. One hundred dollars stays in dollars.</li>
+<li>Type the year of that amount, and the year you want it expressed in. The end year can be earlier. The exponent is then negative, and the amount shrinks if your inflation rate is positive.</li>
+<li>Type an average annual inflation rate in percent. This is your assumption. A long run sketch might use a number near 2, because that is the inflation goal both the Federal Reserve and the Bank of England describe. It is still an assumption, not the average of any particular span of years. Look up the span if you need the historical average.</li>
+<li>Read the result as compound growth at that constant rate. The formula is on the assumptions box above: amount times (1 plus the rate divided by 100), raised to the power of the number of years.</li>
+</ol>
+<div class="callout warning">
+<span class="example-label">Example (the defaults)</span>
+<p style="margin:0">The default inputs are 100, from 2000 to 2024, at 2.5 percent a year. That is 24 years. 100 times 1.025 raised to the 24th power is about 180.87. Going backward five years at the same rate, 100 times 1.025 to the power of minus 5, is about 88.39. These products are the formula. They are not US inflation from 2000 to 2024, and they are not UK inflation from 2000 to 2024. To restate a real historical amount, replace the constant rate with the ratio of two official index levels, described next.</p>
+</div>
+
+<h2>The index method, when you have official levels</h2>
+<p>Statistical agencies publish a price index, not a single average rate. The consumer price index from the BLS, the PCE price index from the BEA, and CPI or CPIH from the ONS are index levels. To restate an amount, multiply it by the later index and divide by the earlier index. Amount in the later year's prices equals amount in the earlier year's prices, times (index at the later date divided by index at the earlier date). Use the same index at both dates. Mixing CPI with PCE, or CPI with CPIH, answers a question you did not mean to ask.</p>
+<p>That ratio allows the inflation rate to differ every year, which is what happened. A constant 2.5 percent compounds smoothly. Actual indexes do not. Quality change, new goods, and updates to the basket are inside the official index and outside this calculator. The BLS explains the CPI methods on its <a href="https://www.bls.gov/cpi/" rel="noopener noreferrer">CPI site</a>. The ONS explains CPI and CPIH on its <a href="https://www.ons.gov.uk/economy/inflationandpriceindices" rel="noopener noreferrer">inflation hub</a>. The <a href="../data/">CPI data guide</a> shows how to switch a FRED chart from the index level to a percent change from a year ago. Use the level, not the percent change, when you need the ratio above.</p>
+<p>A percent change from a year ago is already an inflation rate for that one year. Do not feed a string of those percent changes into this tool as if they were one average, unless you have first turned them into a compound average on purpose and you say so. The tool will treat whatever you type as the constant annual rate.</p>
+
+<h2>Common questions</h2>
+<h3>Does this download inflation?</h3>
+<p>No. The rate box starts at 2.5 because that is a round teaching default near common inflation goals. Change it. The calculator never contacts a statistical agency.</p>
+<h3>Which index should the rate stand in for?</h3>
+<p>Say which index you have in mind before you pick a rate. US contracts and news often mean CPI. The Federal Reserve's goal is stated on PCE. The Bank of England's target is UK CPI. Core indexes leave out food and energy. The answer changes the rate you should type, and this page cannot see which one you meant.</p>
+<h3>Can I use it for wages or house prices?</h3>
+<p>Only as a sketch of a constant growth rate. Wages and house prices are not the consumer price index. If you type a wage growth assumption, say that the result is wages compounded, not prices. The tool does not know the difference.</p>
+
 <h2>Which price index should I think about?</h2>
 <p>US readers often compare <a href="../explainers/cpi-vs-pce.html">CPI versus PCE</a>. Headline CPI is widely cited in contracts and media; the Federal Reserve often discusses PCE, especially core PCE. UK readers usually start with CPI or CPIH from ONS. For why economists sometimes set food and energy aside, see <a href="../explainers/core-vs-headline-inflation.html">core versus headline inflation</a>. Broader context sits on the <a href="../topics/inflation.html">inflation pillar</a> and the <a href="../data/">CPI data guide</a>.</p>
 <p>If you want the interest rate version of the same idea, the <a href="real-interest-rate.html">real interest rate calculator</a> converts a nominal rate and an inflation rate into a real rate.</p>
