@@ -25,8 +25,16 @@
   </url>
   <url>
     <loc>https://simplemacroguide.com/ap-macroeconomics/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
+    <image:image>
+      <image:loc>https://simplemacroguide.com/images/ap-macro-lecture-hall.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://simplemacroguide.com/ap-macroeconomics/practice/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
     <image:image>
       <image:loc>https://simplemacroguide.com/images/ap-macro-lecture-hall.webp</image:loc>
     </image:image>
