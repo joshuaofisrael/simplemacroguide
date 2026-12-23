@@ -715,6 +715,68 @@ h3 {
   body { background: #fff; }
 }
 
+.practice-page { max-width: 52rem; }
+.practice-page p { max-width: 68ch; }
+.exam-panel.calc-panel { max-width: none; }
+.exam-panel label,
+.practice-page label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0.85rem 0 0.35rem;
+}
+.exam-panel select,
+.exam-panel input[type="date"],
+.practice-page input[type="text"] {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.exam-step-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0.85rem 0 0.35rem;
+}
+.exam-panel .exam-choice {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  font-weight: 400;
+  margin: 0.4rem 0;
+}
+.exam-panel input[type="radio"] {
+  width: auto;
+  min-width: 1.1rem;
+  margin: 0.3rem 0 0;
+  padding: 0;
+  flex: 0 0 auto;
+  accent-color: var(--accent);
+}
+.exam-key {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-card);
+}
+.exam-score-list,
+.exam-recap-list { padding-left: 1.2rem; }
+.exam-score-list li,
+.exam-recap-list li { margin-bottom: 0.35rem; }
+
+@media print {
+  .no-print, .exam-panel .calc-actions, #exam-hint-btn, #exam-copy { display: none !important; }
+  .practice-page .page-banner, .breadcrumbs, .toc { display: none; }
+  .exam-key, #exam-result { display: none !important; }
+  body.print-with-key .exam-key,
+  body.print-with-key #exam-result { display: block !important; }
+  .exam-panel { box-shadow: none; }
+}
+
 .hero-home {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);

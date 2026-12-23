@@ -6,6 +6,7 @@ Contact: joshuaofisrael@gmail.com
 
 ## AP Macroeconomics
 - [AP Macroeconomics graphs and unit review](https://simplemacroguide.com/ap-macroeconomics/): Study hub for the six College Board AP Macroeconomics units, the graphs students must draw, and links to interactive explainers on this site. Includes an AP Macro unit 4 review. Educational only, not investment advice.
+- [Daily macro graph exam](https://simplemacroguide.com/ap-macroeconomics/practice/): AP macro graph practice and free response practice. One seeded challenge per UTC date covering AD/AS, the money market, loanable funds, the Phillips curve, or foreign exchange. Educational only, not investment advice.
 
 ## Explainers
 - [Explainers](https://simplemacroguide.com/explainers/): Long form original macroeconomics explainers covering the production possibilities curve, Phillips curve, QE, real rates, Okun's law, natural rate of unemployment, money supply, fiscal dominance, BEA versus ONS GDP, and more.
