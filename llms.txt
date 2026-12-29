@@ -58,6 +58,7 @@ Contact: joshuaofisrael@gmail.com
 - [What Are M1 and M2? What Each Includes](https://simplemacroguide.com/explainers/money-supply-m1-m2.html): US M1 is currency, demand deposits, and other liquid deposits, including savings.
 - [BEA versus ONS GDP](https://simplemacroguide.com/explainers/bea-vs-ons-gdp.html): How US BEA and UK ONS GDP releases differ in calendar, units, and revision habits, with a checklist for fair comparisons.
 - [Fiscal Dominance Explained](https://simplemacroguide.com/explainers/fiscal-dominance.html): What fiscal dominance means, how it differs from ordinary deficits and from QE, UK and US framing, myths, and primary sources.
+- [How to read the jobs report](https://simplemacroguide.com/explainers/how-to-read-the-jobs-report.html): US payrolls versus the unemployment rate, sampling bands, revisions, and why the UK claimant count is not the unemployment rate.
 
 ## Calculators
 - [Calculators](https://simplemacroguide.com/calculators/): Educational macro calculators that run offline in your browser.
@@ -91,11 +92,13 @@ Contact: joshuaofisrael@gmail.com
 - [United States](https://simplemacroguide.com/countries/us.html): US macroeconomic orientation with links to FRED, BEA, BLS, and World Bank data.
 - [United Kingdom](https://simplemacroguide.com/countries/uk.html): UK macroeconomic orientation with links to ONS, Bank of England, and World Bank data.
 - [How to Read CPI Data](https://simplemacroguide.com/data/): Original guide to reading US CPI on FRED and UK CPI/CPIH on ONS, year on year vs monthly, core vs headline.
+- [US inflation rate by year](https://simplemacroguide.com/data/us-inflation-rate-by-year.html): CPI-U annual average and December to December inflation from 1914 to 2025, calculated from BLS index values.
 - [Sources](https://simplemacroguide.com/sources/): Authoritative macro data and institutional sources linked from Simple Macro Guide: Fed, ONS, BEA, IMF, World Bank, and more.
 
 ## Optional
 - [Contact](https://simplemacroguide.com/contact/): Contact Simple Macro Guide by email.
-- [Disclaimer](https://simplemacroguide.com/disclaimer/): Educational disclaimer covering accuracy, no professional relationship, and advertising disclosure (Google AdSense ads, no affiliate links).
+- [Disclaimer](https://simplemacroguide.com/disclaimer/): Educational disclaimer covering accuracy, no professional relationship, and the current no advertising, no affiliate links disclosure.
+- [Editorial policy](https://simplemacroguide.com/editorial/): How Simple Macro Guide writes, sources, dates, and corrects pages.
 - [Terms of Use](https://simplemacroguide.com/terms/): Terms of Use for Simple Macro Guide. Educational information only.
 - [Privacy Policy](https://simplemacroguide.com/privacy/): What the site collects (emails you send, cookieless Cloudflare Web Analytics) and your privacy rights.
 - [About](https://simplemacroguide.com/about/): About Simple Macro Guide: mission, editorial standards, and how the site approaches UK and US macro education.
