@@ -62,8 +62,8 @@
     box.setAttribute("role", "region");
     box.setAttribute("aria-label", "Cookie choices");
     box.innerHTML =
-      '<div class="in"><p>With your permission we use Google Analytics cookies to count visits, and Google may use advertising cookies. ' +
-      'Nothing from Google Analytics loads unless you choose Accept. ' +
+      '<div class="in"><p>With your permission we use Google Analytics cookies to count visits. ' +
+      'Nothing from Google Analytics loads unless you choose Accept. The site currently shows no ads. ' +
       '<a href="/privacy/#google-analytics">Privacy Policy</a></p>' +
       '<div class="b"><button type="button" class="acc">Accept</button>' +
       '<button type="button" class="rej">Reject</button></div></div>';

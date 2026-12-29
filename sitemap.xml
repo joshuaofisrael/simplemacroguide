@@ -241,6 +241,11 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://simplemacroguide.com/data/us-inflation-rate-by-year.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://simplemacroguide.com/calculators/</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -390,9 +395,14 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-<url>
+  <url>
+    <loc>https://simplemacroguide.com/editorial/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://simplemacroguide.com/about/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -683,6 +693,14 @@
     <changefreq>monthly</changefreq>
     <image:image>
       <image:loc>https://simplemacroguide.com/images/explainers-net-exports-port.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://simplemacroguide.com/explainers/how-to-read-the-jobs-report.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <image:image>
+      <image:loc>https://simplemacroguide.com/images/explainers-labor-force-participation-platform.webp</image:loc>
     </image:image>
   </url>
 </urlset>

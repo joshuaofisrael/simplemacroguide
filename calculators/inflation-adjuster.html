@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inflation Adjuster | Simple Macro Guide</title>
-<meta name="description" content="Offline inflation adjuster: estimate purchasing power change across years with vanilla JavaScript.">
+<title>Inflation Adjuster: US CPI or a Constant Rate | Simple Macro Guide</title>
+<meta name="description" content="Adjust a dollar amount with official US CPI-U annual averages from 1913 to 2025, or with a constant inflation rate you choose. Runs in your browser.">
 <link rel="canonical" href="https://simplemacroguide.com/calculators/inflation-adjuster.html">
 <meta name="theme-color" content="#2a6f6f">
-<meta property="og:title" content="Inflation Adjuster | Simple Macro Guide">
-<meta property="og:description" content="Offline inflation adjuster: estimate purchasing power change across years with vanilla JavaScript.">
+<meta property="og:title" content="Inflation Adjuster: US CPI or a Constant Rate | Simple Macro Guide">
+<meta property="og:description" content="Adjust a dollar amount with official US CPI-U annual averages from 1913 to 2025, or with a constant inflation rate you choose. Runs in your browser.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://simplemacroguide.com/calculators/inflation-adjuster.html">
 <meta property="og:site_name" content="Simple Macro Guide">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Inflation Adjuster | Simple Macro Guide">
-<meta name="twitter:description" content="Offline inflation adjuster: estimate purchasing power change across years with vanilla JavaScript.">
+<meta name="twitter:title" content="Inflation Adjuster: US CPI or a Constant Rate | Simple Macro Guide">
+<meta name="twitter:description" content="Adjust a dollar amount with official US CPI-U annual averages from 1913 to 2025, or with a constant inflation rate you choose. Runs in your browser.">
 <meta property="og:image" content="https://simplemacroguide.com/images/calculators-desk.webp">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
@@ -76,7 +76,7 @@
 </nav>
 <header class="hero" style="border:none;margin:0;padding-bottom:0.5rem">
 <h1>Inflation adjuster</h1>
-<p class="lede">Estimate what an amount from one year is worth in another year, using a constant average annual inflation rate you choose. Runs entirely offline in your browser. Educational only.</p>
+<p class="lede">Estimate what a US dollar amount from one year is worth in another year, using official CPI-U annual averages, or a constant rate you choose. Runs in your browser. Educational only.</p>
 </header>
 <figure class="article-photo">
 <img src="../images/calculators-desk.webp" alt="A wooden desk with a calculator, a notebook, a pen, and a cup of coffee" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
@@ -85,21 +85,30 @@
 
 
 <div class="calc-panel" id="inflation-calculator">
-<label for="amount">Starting amount (any currency units)</label>
+<label for="calc-method">Method</label>
+<select id="calc-method">
+<option value="cpi" selected>US CPI-U annual averages</option>
+<option value="rate">Constant annual rate I type</option>
+</select>
+<p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">CPI mode uses BLS CPI-U annual averages for 1913 to 2025. It does not use monthly indexes, and it does not cover 2026 until that year’s annual average is published.</p>
+
+<label for="amount">Starting amount (US dollars in CPI mode)</label>
 <input id="amount" type="number" min="0" step="any" value="100" inputmode="decimal">
-<p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">Enter a nominal amount such as 100. The calculator does not convert currencies.</p>
+<p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">Enter a nominal amount such as 100. CPI mode is a US CPI-U comparison. It does not convert currencies.</p>
 
 <label for="from-year">Start year</label>
-<input id="from-year" type="number" min="1800" max="2200" step="1" value="2000">
+<input id="from-year" type="number" min="1913" max="2025" step="1" value="2000">
 <p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">Year of the starting amount.</p>
 
 <label for="to-year">End year</label>
-<input id="to-year" type="number" min="1800" max="2200" step="1" value="2024">
+<input id="to-year" type="number" min="1913" max="2025" step="1" value="2025">
 <p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">Year you want to express the amount in. Can be earlier or later than the start year.</p>
 
+<div id="rate-fields">
 <label for="avg-rate">Assumed average annual inflation rate (%)</label>
 <input id="avg-rate" type="number" step="0.1" value="2.5" inputmode="decimal">
-<p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">This is your assumption, not a live official series. Try values near a country’s long run average for a rough sketch, then verify with BLS, BEA, or ONS indices.</p>
+<p class="hint" style="font-size:0.85rem;color:var(--ink-muted);margin:0.25rem 0 0.75rem">Used only in constant rate mode. This is your assumption, not a live official series.</p>
+</div>
 
 <div class="calc-actions">
 <button type="button" class="btn" id="calc-inflate">Calculate</button>
@@ -115,17 +124,17 @@
 </div>
 
 <div class="callout" style="margin-top:1.5rem">
-<strong>Assumptions.</strong> Adjusted amount equals Amount times (1 + rate/100) raised to the power of (end year minus start year). The rate is constant every year. There is no basket reweighting, no quality adjustment, and no distinction between CPI, PCE, core, or headline measures. For historical accuracy, use year by year official index ratios from
-<a href="https://www.bls.gov/cpi/" rel="noopener noreferrer">BLS CPI</a>,
-<a href="https://www.bea.gov/data/personal-consumption-expenditures-price-index" rel="noopener noreferrer">BEA PCE</a>, or
-<a href="https://www.ons.gov.uk/economy/inflationandpriceindices" rel="noopener noreferrer">ONS</a>
-instead of a single average rate.
+<strong>Assumptions.</strong> In CPI mode, the adjusted amount equals the starting amount times the end year CPI-U annual average divided by the start year annual average. The series is US CPI-U, all items, not seasonally adjusted, annual averages from 1913 to 2025, retrieved 29 December 2026. It is not PCE, not UK CPI, and not a monthly comparison. In constant rate mode, the adjusted amount equals the starting amount times (1 + rate/100) raised to the power of (end year minus start year). The year by year table is <a href="../data/us-inflation-rate-by-year.html">US inflation rate by year</a>. Official sources: <a href="https://www.bls.gov/cpi/" rel="noopener noreferrer">BLS CPI</a>, <a href="https://fred.stlouisfed.org/series/CPIAUCNS" rel="noopener noreferrer">FRED CPIAUCNS</a>, <a href="https://www.bea.gov/data/personal-consumption-expenditures-price-index" rel="noopener noreferrer">BEA PCE</a>, and <a href="https://www.ons.gov.uk/economy/inflationandpriceindices" rel="noopener noreferrer">ONS</a>.
 </div>
 
 <div class="callout warning">
-<span class="example-label">Example defaults</span>
-<p style="margin:0">Defaults (100 from 2000 to 2024 at 2.5 percent) are illustrative. They are not a claim about actual US or UK inflation over that span.</p>
+<span class="example-label">Worked CPI example</span>
+<p style="margin:0">The CPI-U annual average was 172.200 in 2000 and 321.943 in 2025. An amount of 100 in 2000 matches 100 × 321.943 / 172.200 ≈ 186.96 in 2025 prices. That is a US CPI-U annual average comparison, not a claim about any one household’s basket.</p>
 </div>
+
+<h2>Work the CPI default by hand</h2>
+<p>The boxes open at 100, from 2000 to 2025, in CPI mode. Divide the 2025 annual average by the 2000 annual average, then multiply by 100. The other direction is the one people mix up. 100 in 2025 prices matches about 53.49 in 2000 prices, because 100 × 172.200 / 321.943 is about 53.49. The tool reports the start amount scaled by the index ratio.</p>
+<p>A constant rate is still available for a classroom sketch. It will miss any year that was far from the rate you typed. For a UK comparison, use ONS index ratios rather than this US series.</p>
 
 <h2>Which price index should I think about?</h2>
 <p>US readers often compare <a href="../explainers/cpi-vs-pce.html">CPI versus PCE</a>. Headline CPI is widely cited in contracts and media; the Federal Reserve often discusses PCE, especially core PCE. UK readers usually start with CPI or CPIH from ONS. For why economists sometimes set food and energy aside, see <a href="../explainers/core-vs-headline-inflation.html">core versus headline inflation</a>. Broader context sits on the <a href="../topics/inflation.html">inflation pillar</a> and the <a href="../data/">CPI data guide</a>.</p>
@@ -178,6 +187,7 @@ instead of a single average rate.
 </div>
 </div>
 </footer>
+<script src="../js/cpi-annual.js"></script>
 <script src="../js/main.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dec4f4e1d796410298bde95049563074"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

@@ -18,11 +18,14 @@
     var fromEl = document.getElementById("from-year");
     var toEl = document.getElementById("to-year");
     var rateEl = document.getElementById("avg-rate");
+    var methodEl = document.getElementById("calc-method");
+    var rateFields = document.getElementById("rate-fields");
     var resultEl = document.getElementById("calc-result");
     var amountOut = document.getElementById("result-amount");
     var detailOut = document.getElementById("result-detail");
     var errorEl = document.getElementById("calc-error");
     var resetBtn = document.getElementById("calc-reset");
+    var cpiAnnual = window.SMG_CPI_ANNUAL || null;
 
     function showError(msg) {
       errorEl.textContent = msg;
@@ -43,23 +46,66 @@
       });
     }
 
+    function syncMethod() {
+      if (!methodEl || !rateFields) return;
+      var cpiMode = methodEl.value === "cpi";
+      rateFields.hidden = cpiMode;
+      if (fromEl) {
+        fromEl.min = cpiMode ? "1913" : "1800";
+        fromEl.max = cpiMode ? "2025" : "2200";
+      }
+      if (toEl) {
+        toEl.min = cpiMode ? "1913" : "1800";
+        toEl.max = cpiMode ? "2025" : "2200";
+      }
+    }
+    if (methodEl) {
+      methodEl.addEventListener("change", syncMethod);
+      syncMethod();
+    }
+
     calcBtn.addEventListener("click", function () {
       clearError();
       var amount = parseFloat(amountEl.value);
       var fromYear = parseInt(fromEl.value, 10);
       var toYear = parseInt(toEl.value, 10);
       var rate = parseFloat(rateEl.value);
+      var method = methodEl ? methodEl.value : "rate";
 
       if (!isFinite(amount) || amount < 0) {
         showError("Enter an amount of zero or greater.");
         return;
       }
-      if (!isFinite(fromYear) || !isFinite(toYear) || fromYear < 1800 || toYear < 1800) {
-        showError("Enter valid years (1800 or later).");
-        return;
-      }
       if (toYear === fromYear) {
         showError("Choose different start and end years.");
+        return;
+      }
+
+      if (method === "cpi") {
+        if (!cpiAnnual) {
+          showError("CPI annual averages failed to load. Switch to constant rate mode, or reload the page.");
+          return;
+        }
+        if (!isFinite(fromYear) || !isFinite(toYear) || !cpiAnnual[fromYear] || !cpiAnnual[toYear]) {
+          showError("CPI mode covers annual averages from 1913 to 2025.");
+          return;
+        }
+        var startIndex = cpiAnnual[fromYear];
+        var endIndex = cpiAnnual[toYear];
+        var adjustedCpi = amount * (endIndex / startIndex);
+        amountOut.textContent = formatMoney(adjustedCpi);
+        detailOut.textContent =
+          formatMoney(amount) + " in " + fromYear +
+          " ≈ " + formatMoney(adjustedCpi) + " in " + toYear +
+          " using US CPI-U annual averages (" + startIndex.toFixed(3) +
+          " in " + fromYear + ", " + endIndex.toFixed(3) + " in " + toYear +
+          "). This is a US CPI comparison, not PCE or UK CPI.";
+        resultEl.classList.add("visible");
+        return;
+      }
+
+      if (!isFinite(fromYear) || !isFinite(toYear) || fromYear < 1800 || toYear < 1800) {
+        showError("Enter valid years (1800 or later).");
         return;
       }
       if (!isFinite(rate) || rate < -50 || rate > 100) {
@@ -86,8 +132,10 @@
       resetBtn.addEventListener("click", function () {
         amountEl.value = "100";
         fromEl.value = "2000";
-        toEl.value = "2024";
+        toEl.value = "2025";
         rateEl.value = "2.5";
+        if (methodEl) methodEl.value = "cpi";
+        syncMethod();
         clearError();
         resultEl.classList.remove("visible");
       });
