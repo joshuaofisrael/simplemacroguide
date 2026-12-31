@@ -1,8 +1,34 @@
 # Simple Macro Guide
 
-> Simple Macro Guide publishes original, plain language explainers, a glossary, country context pages and free browser calculators on macroeconomics for UK and US readers. Pages answer the question first, then show formulas, worked examples and links to primary sources such as the Federal Reserve, BEA, BLS, ONS and the Bank of England. The site is educational only and is not investment, financial, tax or legal advice.
+> Simple Macro Guide is an economic indicator lookup: one structured page per indicator for what it measures, who publishes it, the release schedule, and how to read it on BLS, BEA and FRED, plus country key indicator hubs. Longer explainers, a glossary and calculators remain for mechanisms and comparisons. The site is educational only and is not investment, financial, tax or legal advice. Figures carry source and retrieval date; we do not invent statistics.
 
 Contact: joshuaofisrael@gmail.com
+
+
+## Indicators
+- [Economic indicator lookup](https://simplemacroguide.com/indicators/): Index of structured indicator pages.
+- [CPI](https://simplemacroguide.com/indicators/cpi.html): What CPI measures, BLS publisher, schedule, FRED CPIAUCSL, how to read it.
+- [Core PCE](https://simplemacroguide.com/indicators/core-pce.html): Core PCE from BEA, FRED PCEPILFE, how to read the Fed’s preferred underlying gauge.
+- [PCE price index](https://simplemacroguide.com/indicators/pce.html): Headline PCE from BEA and FRED PCEPI.
+- [Unemployment rate](https://simplemacroguide.com/indicators/unemployment-rate.html): U-3 from BLS, FRED UNRATE, jobs report schedule.
+- [Jobs report](https://simplemacroguide.com/indicators/jobs-report.html): The Employment Situation, nonfarm payrolls, FRED PAYEMS.
+- [GDP](https://simplemacroguide.com/indicators/gdp.html): BEA GDP, FRED GDPC1 and quarterly growth, how to read vintages.
+- [PPI](https://simplemacroguide.com/indicators/ppi.html): Producer Price Index from BLS and FRED PPIACO.
+- [Retail sales](https://simplemacroguide.com/indicators/retail-sales.html): Census advance retail sales and FRED RSXFS.
+- [JOLTS](https://simplemacroguide.com/indicators/jolts.html): Job openings from BLS JOLTS and FRED JTSJOL.
+- [Industrial production](https://simplemacroguide.com/indicators/industrial-production.html): Fed G.17 industrial production and FRED INDPRO.
+- [Housing starts](https://simplemacroguide.com/indicators/housing-starts.html): Census housing starts and FRED HOUST.
+- [US inflation rate by year](https://simplemacroguide.com/data/us-inflation-rate-by-year.html): How to look up annual CPI inflation on FRED without an invented table.
+
+## Countries
+- [Country key indicator hubs](https://simplemacroguide.com/countries/): US, UK, euro area, Japan, Canada, China, Germany.
+- [United States](https://simplemacroguide.com/countries/us.html): US key indicators mapped to BLS, BEA, Census, Fed and FRED.
+- [United Kingdom](https://simplemacroguide.com/countries/uk.html): ONS and Bank of England pathways.
+- [Euro area](https://simplemacroguide.com/countries/euro-area.html): Eurostat HICP, GDP, unemployment, ECB rates.
+- [Japan](https://simplemacroguide.com/countries/japan.html): Statistics Bureau, Cabinet Office, Bank of Japan.
+- [Canada](https://simplemacroguide.com/countries/canada.html): Statistics Canada and Bank of Canada.
+- [China](https://simplemacroguide.com/countries/china.html): NBS pathways with cross country caution.
+- [Germany](https://simplemacroguide.com/countries/germany.html): Destatis and euro area HICP context.
 
 ## AP Macroeconomics
 - [AP Macroeconomics graphs and unit review](https://simplemacroguide.com/ap-macroeconomics/): Study hub for the six College Board AP Macroeconomics units, the graphs students must draw, and links to interactive explainers on this site. Includes an AP Macro unit 4 review. Educational only, not investment advice.
