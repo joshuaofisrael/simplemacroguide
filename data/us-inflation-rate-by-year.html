@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US inflation rate by year: how to look it up on FRED | Simple Macro Guide</title>
+<meta name="description" content="How to look up US inflation rate by year on FRED using CPIAUCSL, with a sourced latest monthly print. No invented annual table.">
+<link rel="canonical" href="https://simplemacroguide.com/data/us-inflation-rate-by-year.html">
+<meta name="theme-color" content="#2a6f6f">
+<meta property="og:title" content="US inflation rate by year: how to look it up on FRED | Simple Macro Guide">
+<meta property="og:description" content="How to look up US inflation rate by year on FRED using CPIAUCSL, with a sourced latest monthly print. No invented annual table.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://simplemacroguide.com/data/us-inflation-rate-by-year.html">
+<meta property="og:site_name" content="Simple Macro Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="US inflation rate by year: how to look it up on FRED | Simple Macro Guide">
+<meta name="twitter:description" content="How to look up US inflation rate by year on FRED using CPIAUCSL, with a sourced latest monthly print. No invented annual table.">
+<meta property="og:image" content="https://simplemacroguide.com/images/topics-grocery-aisle.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A grocery aisle with shelves of packaged food and price labels">
+<meta name="twitter:image" content="https://simplemacroguide.com/images/topics-grocery-aisle.webp">
+<meta name="twitter:image:alt" content="A grocery aisle with shelves of packaged food and price labels">
+<link rel="stylesheet" href="../css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US inflation rate by year: how to look it up",
+  "description": "How to look up US inflation by year on FRED CPIAUCSL.",
+  "url": "https://simplemacroguide.com/data/us-inflation-rate-by-year.html",
+  "image": "https://simplemacroguide.com/images/topics-grocery-aisle.webp",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://simplemacroguide.com/#organization",
+    "name": "Simple Macro Guide",
+    "url": "https://simplemacroguide.com/",
+    "brand": {
+      "@type": "Brand",
+      "name": "Simple Macro Guide"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://simplemacroguide.com/#organization",
+    "name": "Simple Macro Guide",
+    "url": "https://simplemacroguide.com/",
+    "brand": {
+      "@type": "Brand",
+      "name": "Simple Macro Guide"
+    }
+  },
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "about": {
+    "@type": "Thing",
+    "name": "US inflation rate by year"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://simplemacroguide.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indicators",
+      "item": "https://simplemacroguide.com/indicators/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "US inflation rate by year: how to look it up",
+      "item": "https://simplemacroguide.com/data/us-inflation-rate-by-year.html"
+    }
+  ]
+}
+</script>
+<script>window.__mtmGaId="G-LEF2FRZZ2N";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});</script>
+<script src="../js/consent.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="../">Simple <span>Macro</span> Guide</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Primary"><ul>
+<li><a href="../">Home</a></li>
+<li><a href="../indicators/">Indicators</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../explainers/">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<article class="narrow">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<ol>
+<li><a href="../">Home</a></li>
+<li><a href="./">Data</a></li>
+<li aria-current="page">US inflation rate by year</li>
+</ol>
+</nav>
+<header class="hero" style="border:none;margin:0;padding-bottom:0">
+<h1>US inflation rate by year: how to look it up</h1>
+<p class="article-meta">Data lookup · FRED CPIAUCSL · Educational only · Updated 31 Dec 2026</p>
+</header>
+<div class="article-body">
+<p>Readers searching for “US inflation rate by year” usually want annual CPI inflation. This page does not invent a year by year table. It shows how to pull the series from FRED so every figure stays sourced.</p>
+<dl class="lookup-facts" aria-label="Indicator facts">
+<div><dt>What you want</dt><dd>Annual or year over year CPI inflation for the United States.</dd></div>
+<div><dt>Who publishes CPI</dt><dd><a href="https://www.bls.gov/cpi/" rel="noopener noreferrer">BLS</a></dd></div>
+<div><dt>FRED series</dt><dd><a href="https://fred.stlouisfed.org/series/CPIAUCSL" rel="noopener noreferrer">CPIAUCSL</a></dd></div>
+<div><dt>Related lookup</dt><dd><a href="../indicators/cpi.html">CPI indicator page</a></dd></div>
+</dl>
+<h2>Steps on FRED</h2>
+<ol>
+<li>Open <a href="https://fred.stlouisfed.org/series/CPIAUCSL" rel="noopener noreferrer">CPIAUCSL</a>.</li>
+<li>Change units to <strong>Percent Change from Year Ago</strong> for a year over year inflation rate.</li>
+<li>For calendar year averages, use FRED’s edit graph tools to aggregate to annual frequency, or download the monthly CSV and average within each year.</li>
+</ol>
+<h2>Latest monthly print (sourced)</h2>
+<p>As a current anchor, not an annual table: FRED CPIAUCSL for November 2026 is index 337.196, year over year 3.73% versus November 2025. Retrieved 31 Dec 2026.</p>
+<p>For the full CPI lookup card, see <a href="../indicators/cpi.html">What is the CPI and how do you read it?</a>.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://fred.stlouisfed.org/series/CPIAUCSL" rel="noopener noreferrer">FRED CPIAUCSL</a> (retrieved 31 Dec 2026)</li>
+<li><a href="https://www.bls.gov/cpi/" rel="noopener noreferrer">BLS CPI</a></li>
+</ul>
+</div>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<a class="logo" href="../" style="color:#fff;text-decoration:none">Simple <span style="color:#a8d4d4">Macro</span> Guide</a>
+<p style="margin:0.6rem 0 0;max-width:28rem">Economic indicator lookup for readers who want to know what a release measures, who publishes it, and how to read it. Educational only; not investment advice.</p>
+</div>
+<div>
+<h2>Explore</h2>
+<ul>
+<li><a href="../indicators/">Indicators</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../explainers/">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+<li><a href="../sources/">Sources</a></li>
+</ul>
+</div>
+<div>
+<h2>About</h2>
+<ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../editorial/">Editorial policy</a></li>
+<li><a href="mailto:joshuaofisrael@gmail.com?subject=%5BContact%3A%20simplemacroguide%5D">Email</a></li>
+</ul>
+</div>
+<div class="footer-note">
+<p>Content is for education. Not financial, investment, tax, or legal advice. Verify figures with primary sources such as BLS, BEA, FRED, and ONS.</p>
+<ul class="footer-legal-links" aria-label="Legal">
+<li><a href="../terms/">Terms of Use</a></li>
+<li><a href="../privacy/">Privacy Policy</a></li>
+<li><a href="../image-policy/">Image policy</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><button type="button" class="consent-link" data-consent-open>Cookie choices</button></li>
+</ul>
+</div>
+</div>
+</footer>
+<script src="../js/main.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dec4f4e1d796410298bde95049563074"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

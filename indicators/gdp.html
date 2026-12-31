@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GDP: what it measures, who publishes it, and how to read it | Simple Macro Guide</title>
+<meta name="description" content="US GDP from BEA: what it measures, advance/second/third estimates, FRED GDPC1 and A191RL1Q225SBEA, and how to read growth rates.">
+<link rel="canonical" href="https://simplemacroguide.com/indicators/gdp.html">
+<meta name="theme-color" content="#2a6f6f">
+<meta property="og:title" content="GDP: what it measures, who publishes it, and how to read it | Simple Macro Guide">
+<meta property="og:description" content="US GDP from BEA: what it measures, advance/second/third estimates, FRED GDPC1 and A191RL1Q225SBEA, and how to read growth rates.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://simplemacroguide.com/indicators/gdp.html">
+<meta property="og:site_name" content="Simple Macro Guide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GDP: what it measures, who publishes it, and how to read it | Simple Macro Guide">
+<meta name="twitter:description" content="US GDP from BEA: what it measures, advance/second/third estimates, FRED GDPC1 and A191RL1Q225SBEA, and how to read growth rates.">
+<meta property="og:image" content="https://simplemacroguide.com/images/explainers-nominal-vs-real-gdp-factory.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="A quiet factory floor with empty workbenches">
+<meta name="twitter:image" content="https://simplemacroguide.com/images/explainers-nominal-vs-real-gdp-factory.webp">
+<meta name="twitter:image:alt" content="A quiet factory floor with empty workbenches">
+<link rel="stylesheet" href="../css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What is GDP and how do you read a GDP release?",
+  "description": "US GDP from BEA: what it measures, advance/second/third estimates, FRED GDPC1 and A191RL1Q225SBEA, and how to read growth rates.",
+  "url": "https://simplemacroguide.com/indicators/gdp.html",
+  "image": "https://simplemacroguide.com/images/explainers-nominal-vs-real-gdp-factory.webp",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://simplemacroguide.com/#organization",
+    "name": "Simple Macro Guide",
+    "url": "https://simplemacroguide.com/",
+    "brand": {
+      "@type": "Brand",
+      "name": "Simple Macro Guide"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://simplemacroguide.com/#organization",
+    "name": "Simple Macro Guide",
+    "url": "https://simplemacroguide.com/",
+    "brand": {
+      "@type": "Brand",
+      "name": "Simple Macro Guide"
+    }
+  },
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "about": {
+    "@type": "Thing",
+    "name": "GDP"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://simplemacroguide.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Indicators",
+      "item": "https://simplemacroguide.com/indicators/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What is GDP and how do you read a GDP release?",
+      "item": "https://simplemacroguide.com/indicators/gdp.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://simplemacroguide.com/indicators/gdp.html",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://simplemacroguide.com/#organization",
+    "name": "Simple Macro Guide",
+    "url": "https://simplemacroguide.com/",
+    "brand": {
+      "@type": "Brand",
+      "name": "Simple Macro Guide"
+    }
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who publishes US GDP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Bureau of Economic Analysis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What FRED series is quarterly real GDP growth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A191RL1Q225SBEA."
+      }
+    }
+  ]
+}
+</script>
+<script>window.__mtmGaId="G-LEF2FRZZ2N";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});</script>
+<script src="../js/consent.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="../">Simple <span>Macro</span> Guide</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Primary"><ul>
+<li><a href="../">Home</a></li>
+<li><a href="../indicators/" aria-current="page">Indicators</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../explainers/">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<article class="narrow">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<ol>
+<li><a href="../">Home</a></li>
+<li><a href="./">Indicators</a></li>
+<li aria-current="page">GDP</li>
+</ol>
+</nav>
+<header class="hero" style="border:none;margin:0;padding-bottom:0">
+<h1>What is GDP and how do you read a GDP release?</h1>
+<p class="article-meta">Indicator lookup · Educational only · Updated 31 Dec 2026</p>
+</header>
+<figure class="article-photo">
+<img src="../images/explainers-nominal-vs-real-gdp-factory.webp" alt="A quiet factory floor with empty workbenches" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
+<figcaption>Illustrative AI generated photo <a class="src" href="../image-policy/">Source</a></figcaption>
+</figure>
+<div class="article-body">
+<p>GDP is the headline measure of output. Reading a release means knowing whether you are looking at a level, a quarterly annualized growth rate, or a year over year comparison, and which estimate vintage you have.</p>
+<dl class="lookup-facts" aria-label="Indicator facts">
+<div><dt>What it measures</dt><dd>Market value of final goods and services produced in a country in a period. Real GDP removes price changes.</dd></div>
+<div><dt>Who publishes it (US)</dt><dd><a href="https://www.bea.gov/data/gdp/gross-domestic-product" rel="noopener noreferrer">BEA</a></dd></div>
+<div><dt>Release schedule</dt><dd>Quarterly, with advance, second, and third estimates on a published BEA calendar.</dd></div>
+<div><dt>Primary FRED series</dt><dd><a href="https://fred.stlouisfed.org/series/GDPC1" rel="noopener noreferrer">GDPC1</a> (real GDP level); <a href="https://fred.stlouisfed.org/series/A191RL1Q225SBEA" rel="noopener noreferrer">A191RL1Q225SBEA</a> (quarterly growth, SAAR)</dd></div>
+<div><dt>Also see</dt><dd><a href="../explainers/nominal-vs-real-gdp.html">Nominal vs real GDP</a>, <a href="../explainers/bea-vs-ons-gdp.html">BEA vs ONS GDP</a></dd></div>
+</dl>
+
+<h2>How to read a GDP print</h2>
+<p>US headlines usually quote the seasonally adjusted annual rate of real GDP growth for the quarter. FRED series A191RL1Q225SBEA carries that growth rate. GDPC1 is the real GDP level in chained dollars. For UK comparisons, start with the <a href="../explainers/bea-vs-ons-gdp.html">BEA versus ONS</a> explainer rather than forcing one number across countries.</p>
+<h2>Latest figure (sourced)</h2>
+<p>FRED <a href="https://fred.stlouisfed.org/series/A191RL1Q225SBEA" rel="noopener noreferrer">A191RL1Q225SBEA</a> for 2026 Q3 is 4.3% (percent change from preceding quarter, SAAR). Real GDP level <a href="https://fred.stlouisfed.org/series/GDPC1" rel="noopener noreferrer">GDPC1</a> is 24,663.360 billion chained 2017 dollars. Retrieved 31 Dec 2026.</p>
+
+<div class="compare-box">
+<h2>Related indicator lookups</h2>
+<ul>
+<li><a href="./">All indicators</a></li>
+<li><a href="../countries/us.html">United States key indicators</a></li>
+<li><a href="../sources/">Primary source directory</a></li>
+</ul>
+</div>
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Who publishes US GDP?</h3>
+<p>The Bureau of Economic Analysis.</p>
+<h3>What FRED series is quarterly real GDP growth?</h3>
+<p>A191RL1Q225SBEA.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.bea.gov/data/gdp/gross-domestic-product" rel="noopener noreferrer">BEA GDP</a> (retrieved 31 Dec 2026)</li>
+<li><a href="https://fred.stlouisfed.org/series/A191RL1Q225SBEA" rel="noopener noreferrer">FRED A191RL1Q225SBEA</a> (retrieved 31 Dec 2026)</li>
+<li><a href="https://fred.stlouisfed.org/series/GDPC1" rel="noopener noreferrer">FRED GDPC1</a> (retrieved 31 Dec 2026)</li>
+</ul>
+<p class="photo-note">Figures above are taken from the cited FRED series CSV history and dated 31 Dec 2026. This page is not a forecast and not investment advice.</p>
+</div>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div>
+<a class="logo" href="../" style="color:#fff;text-decoration:none">Simple <span style="color:#a8d4d4">Macro</span> Guide</a>
+<p style="margin:0.6rem 0 0;max-width:28rem">Economic indicator lookup for readers who want to know what a release measures, who publishes it, and how to read it. Educational only; not investment advice.</p>
+</div>
+<div>
+<h2>Explore</h2>
+<ul>
+<li><a href="../indicators/">Indicators</a></li>
+<li><a href="../countries/">Countries</a></li>
+<li><a href="../explainers/">Explainers</a></li>
+<li><a href="../glossary/">Glossary</a></li>
+<li><a href="../calculators/">Calculators</a></li>
+<li><a href="../sources/">Sources</a></li>
+</ul>
+</div>
+<div>
+<h2>About</h2>
+<ul>
+<li><a href="../about/">About</a></li>
+<li><a href="../faq/">FAQ</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../editorial/">Editorial policy</a></li>
+<li><a href="mailto:joshuaofisrael@gmail.com?subject=%5BContact%3A%20simplemacroguide%5D">Email</a></li>
+</ul>
+</div>
+<div class="footer-note">
+<p>Content is for education. Not financial, investment, tax, or legal advice. Verify figures with primary sources such as BLS, BEA, FRED, and ONS.</p>
+<ul class="footer-legal-links" aria-label="Legal">
+<li><a href="../terms/">Terms of Use</a></li>
+<li><a href="../privacy/">Privacy Policy</a></li>
+<li><a href="../image-policy/">Image policy</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../contact/">Contact</a></li>
+<li><button type="button" class="consent-link" data-consent-open>Cookie choices</button></li>
+</ul>
+</div>
+</div>
+</footer>
+<script src="../js/main.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "dec4f4e1d796410298bde95049563074"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

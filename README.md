@@ -1,7 +1,7 @@
 # Simple Macro Guide
 
 Static educational site for **simplemacroguide.com**  
-Brand: Simple Macro Guide
+Brand: Simple Macro Guide — economic indicator lookup
 
 ## Local preview
 
@@ -36,10 +36,12 @@ Optional: add a host-level HTTPS redirect (cPanel → Domains / Force HTTPS).
 
 | Path | Purpose |
 |------|---------|
-| `index.html` | Home |
-| `topics/` | Index + 6 pillar articles |
+| `index.html` | Home (indicator lookup positioning) |
+| `indicators/` | One structured page per economic indicator |
+| `countries/` | Key indicator hubs (US, UK, euro area, Japan, Canada, China, Germany) |
+| `explainers/` | Longer mechanism and comparison pages |
+| `topics/` | Kept ranking pillars; thin hubs redirected (see REBRAND_REDIRECTS.md) |
 | `glossary/` | ~30 terms with anchors |
-| `countries/` | Index, US, UK snapshots |
 | `calculators/` | Index + inflation adjuster |
 | `contact/` | Mailto contact form |
 | `disclaimer/` | Educational / not advice |
@@ -55,7 +57,10 @@ Optional: add a host-level HTTPS redirect (cPanel → Domains / Force HTTPS).
 
 ## Content map (SEO expansion)
 
-- `/explainers/` — long-form original posts (Phillips curve, QE, real rates, PPP, fiscal multipliers, recessions)
-- `/data/` — how to read CPI via FRED/ONS
+- `/indicators/` — structured lookup pages (CPI, core PCE, unemployment, GDP, jobs report, PPI, retail sales, …)
+- `/countries/` — key indicator hubs by country or area
+- `/explainers/` — long-form posts kept where they rank
+- `/data/` — how to read CPI via FRED/ONS; US inflation by year lookup guide
 - `/sources/` — primary source directory
 - `/llms.txt` — machine-readable site summary
+- `REBRAND_REDIRECTS.md` — thin page 301 list for Cloudflare
