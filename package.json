@@ -1,0 +1,12 @@
+{
+  "name": "simplemacroguide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:consent": "node tests/consent-check.mjs",
+    "test:a11y": "node tests/a11y-check.mjs",
+    "test:legal-pages": "node tests/legal-pages-check.mjs",
+    "test:license": "node tests/license-manifest-check.mjs",
+    "test:legal-gate": "python3 scripts/legal_gate.py check --no-queue"
+  }
+}
